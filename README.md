@@ -6,7 +6,7 @@
 - 🌱 I specialize in data science and machine learning with plans to explore quantum machine learning later
 - 🔭 I’m also an amateur astrophysicist, exploring machine learning for astrophysical data 
 - 🐶 (useless fact: I love cats and dogs)
-- 📫 https://www/linkedin.com/in/fanoela
+- 📫 https://www.linkedin.com/in/fanoela
 
 ## Tech Stack
 - **Languages:** Python, C, C++
