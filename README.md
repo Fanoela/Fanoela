@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi guys 👋
 
-<!--
-**Fanoela/Fanoela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## I'm Fanoela 
 
-Here are some ideas to get you started:
+- ✨ I’m currently a computer science student at the University of Antananarivo, Madagascar
+- 🌱 I specialize in data science and machine learning with plans to explore quantum machine learning later
+- 🔭 I’m also an amateur astrophysicist, exploring machine learning for astrophysical data 
+- 🐶 (useless fact: I love cats and dogs)
+- 📫 https://www/linkedin.com/in/fanoela
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Languages:** Python, C, C++
+- **ML/Data:** scikit-learn, TensorFlow, pandas, numpy, matplotlib, seaborn
+- **Web:** FastAPI, MySQL, HTML/CSS/JS
