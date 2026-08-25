@@ -1,6 +1,6 @@
 # Hi guyyys! 
 
-## My name is Fanoela 🤓
+## My name is Fanoela ᯓ★
 
 - 🌱 I’m currently a computer science student at the University of Antananarivo, Madagascar
 - ✨ I specialize in data science and machine learning with plans to explore quantum machine learning later
@@ -8,7 +8,7 @@
 - 🐶 (useless fact, I love cats and dogs)
 - 📫 https://www.linkedin.com/in/fanoela
 
-## Tech Stack
+## Tech Stack ⚛︎
 - **Languages:** Python, C, C++
 - **ML/Data:** scikit-learn, TensorFlow, pandas, numpy, matplotlib, seaborn
 - **Web:** FastAPI, MySQL, PHP, HTML/CSS/Javascript
