@@ -34,7 +34,7 @@
 
 ### 🌌 Astro Stack
 
-![Astropy](https://img.shields.io/badge/ASTROPY-FF8C00?style=for-the-badge)
+![Astropy](https://img.shields.io/badge/ASTROPY-FF8C00?style=for-the-badge&logo=python&logoColor=white)
 ![AstroML](https://img.shields.io/badge/AstroML-00796B?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🛠️ Operating System
